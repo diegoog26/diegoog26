@@ -21,6 +21,18 @@ Sistema desktop para gerenciamento de clientes e serviços desenvolvido em Java 
 
 #
 
+### 🏢 Kendra Corretora
+
+Aplicação web desenvolvida para uma corretora de seguros, com páginas institucionais, gerenciamento de clientes e área administrativa. Possui integração entre front-end, back-end e banco de dados.
+
+Tecnologias: HTML • CSS • JavaScript • Java (JSP/Servlets) • MySQL
+
+Funcionalidades: Autenticação de usuários • Área administrativa • CRUD de clientes • Integração com banco de dados.
+
+🔗 Repositório: [https://github.com/diegoog26/Kendra-Corretora-De-Seguros-Site.git](https://github.com/diegoog26/Kendra-Corretora-De-Seguros-Site.git)
+
+#
+
 # 💻 Tecnologias que eu uso no dia a dia
 
 ![Windows](https://img.shields.io/badge/WINDOWS-blue?style=for-the-badge)
