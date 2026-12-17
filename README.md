@@ -46,3 +46,15 @@ Funcionalidades: Autenticação de usuários • Área administrativa • CRUD d
 ![Linux](https://img.shields.io/badge/LINUX-green?style=for-the-badge&logo=linux&logoColor=white)
 ![Orange](https://img.shields.io/badge/JAVA-orange?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-white?style=for-the-badge&logo=MySQL)
+
+# 📜 Certificados
+
+<a href="./pdf/LinuxUnhatchedUpdate20261217-20-b5pkdt.pdf" target="_blank">
+    <img src="./img/linux-unhatched.png" alt="Linux Unhatched">
+</a>
+<a href="./pdf/operating-systems-support.pdf" target="_blank">
+    <img src="./img/operating-systems-support.png" alt="Opering Systems Support">
+</a>
+<a href="./pdf/OperatingSystemsBasicsUpdate20261217-20-9gu0qr.pdf" target="_blank">
+    <img src="./img/operating-systems-basics.png" alt="Opering Systems Basics">
+</a>
